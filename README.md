@@ -12,8 +12,8 @@ I'm a BCA student passionate about web development. I enjoy learning new technol
 - Git & GitHub
 
 ### 🚀 My Projects
-- **QR Code Generator** – A web application to generate and download QR codes.
-- **Tic Tac Toe Game** – A simple and interactive browser game.
+- **[QR Code Generator](https://github.com/khushbooupadhyay2004/QR-CODE-GENERATOR)** – A web application to generate and download QR codes.
+- **[Tic Tac Toe Game](https://github.com/khushbooupadhyay2004/TIC-TAC-TOE-GAME)** – A simple and interactive browser game.
 
 ### 🌱 Currently Learning
 - Advanced JavaScript
