@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Khushboo Upadhyay 👋
 
-<!--
-**khushbooupadhyay2004/khushbooupadhyay2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Aspiring Frontend Developer
 
-Here are some ideas to get you started:
+I'm a BCA student passionate about web development. I enjoy learning new technologies and building projects to improve my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills
+- HTML
+- CSS
+- JavaScript
+- React (Basics)
+- Git & GitHub
+
+### 🚀 My Projects
+- **QR Code Generator** – A web application to generate and download QR codes.
+- **Tic Tac Toe Game** – A simple and interactive browser game.
+
+### 🌱 Currently Learning
+- Advanced JavaScript
+- React
+- Frontend Development
+
+### 🎯 Career Goal
+To become a skilled Frontend Developer and build useful, user-friendly web applications.
+
+### 📫 Connect With Me
+- GitHub: [@khushbooupadhyay2004](https://github.com/khushbooupadhyay2004)
+- LinkedIn: [Khushboo Upadhyay](https://www.linkedin.com/in/khushbo-upadhyay-36a8a63a6/)
